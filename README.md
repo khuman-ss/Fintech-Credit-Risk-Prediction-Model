@@ -59,8 +59,8 @@ To run the risk assessment engine locally:
 
 1.  **Clone the Repository**:
     ```bash
-    git clone [https://github.com/khuman-ss/credit-risk-prediction-model](https://github.com/khuman-ss/credit-risk-prediction-model)
-    cd credit-risk-prediction-model
+    git clone https://github.com/khuman-ss/Fintech-Credit-Risk-Prediction-Model.git
+
     ```
 
 2.  **Install Dependencies**:
@@ -76,12 +76,3 @@ To run the risk assessment engine locally:
 
 ---
 
-## 🧑‍💻 Author
-
-**Khuman Singh Sonwani** *Data Science Undergrad at IIIT Naya Raipur | Fintech & Analytics Enthusiast*
-
-* 📂 [GitHub](https://github.com/khuman-ss)
-* 🔗 [LinkedIn](https://linkedin.com/in/khumansinghsonwani/)
-* 📧 [Email](mailto:khumanss1974@gmail.com)
-
----
